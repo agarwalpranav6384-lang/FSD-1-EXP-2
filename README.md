@@ -1,0 +1,3 @@
+ Message Input UI with Character Counter
+
+This project is a simple and modern message input interface built using HTML, CSS, and JavaScript. It features a stylish textarea with a dark gradient background and a live character counter that updates as the user types. The input field allows a maximum of 150 characters and visually displays the current character count in real time. The design uses a glassmorphism effect with smooth styling to enhance the user experience. The project is structured into three separate files: index.html for layout, style.css for design, and script.js for functionality. It can be easily run by opening the index.html file in any web browser and serves as a basic example of dynamic UI interaction using JavaScript.
