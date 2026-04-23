@@ -1,0 +1,39 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(circle at center, #0a1f44, #020d24);
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    position: relative;
+}
+
+textarea {
+    width: 400px;
+    height: 150px;
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid rgba(255,255,255,0.2);
+    background: rgba(255,255,255,0.05);
+    color: white;
+    font-size: 18px;
+    outline: none;
+    resize: none;
+    backdrop-filter: blur(8px);
+}
+
+textarea::placeholder {
+    color: rgba(255,255,255,0.6);
+}
+
+.counter {
+    position: absolute;
+    right: 10px;
+    bottom: -25px;
+    color: rgba(255,255,255,0.7);
+    font-size: 18px;
+}
